@@ -1,4 +1,4 @@
-![](PaintMenu.jpg)# BattleShips Game Design Document: #
+# BattleShips Game Design Document: #
 ---
 ## Team:  
 Ryan Black	Aslan Chadwick      Lachlan Parrent-Seidel
@@ -12,7 +12,7 @@ The winner is the player who destroys all of the enemy’s ships first.
 The target platform for this project is windows pc , it will be coded in the c# language. 
   
 **Game Screens:**    
-/PaintMenu.jpg
+![](PaintMenu.jpg)
 **User Interface:**  
 
 ##Game Screens:  
