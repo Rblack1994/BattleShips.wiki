@@ -1,4 +1,4 @@
-# BattleShips Game Design Document: #
+![](PaintMenu.jpg)# BattleShips Game Design Document: #
 ---
 ## Team:  
 Ryan Black	Aslan Chadwick      Lachlan Parrent-Seidel
