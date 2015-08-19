@@ -7,7 +7,7 @@ Battleships is a turn based strategy game played on a 10x10 grid where players m
 The winner is the player who destroys all of the enemy’s ships first.  
   
 **Game Screens:**    
-  
+/PaintMenu.jpg
 **User Interface:**  
   
 **Gameplay:**  
