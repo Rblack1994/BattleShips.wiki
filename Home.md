@@ -1,4 +1,5 @@
 # BattleShips Game Design Document: #
+---
 ## Team: ##   
 Ryan Black	Aslan Chadwick      Lachlan Parrent-Seidel
 
@@ -6,6 +7,7 @@ Ryan Black	Aslan Chadwick      Lachlan Parrent-Seidel
 ###Game Summary###
 Battleships is a turn based strategy game played on a 10x10 grid where players must attempt to correctly track and destroy enemy ships by identifying their location inside the grid. There are 5 types of ships with size varying from 5-2 units in length.
 The winner is the player who destroys all of the enemy’s ships first.  
+
 ###Implementation###
 The target platform for this project is windows pc , it will be coded in the c# language. 
   
