@@ -12,4 +12,4 @@ The winner is the player who destroys all of the enemy’s ships first.
   
 **Gameplay: ** 
   
-**Assests: ** 
+**Assests:  **
