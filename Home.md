@@ -10,10 +10,11 @@ The winner is the player who destroys all of the enemy’s ships first.
 
 ###Implementation
 The target platform for this project is windows pc , it will be coded in the c# language. 
-![](https://github.com/Rblack1994/BattleShips/blob/master/image.jpg)
+
 
 **Game Screens:**    
-![](PaintMenu.jpg)
+![](https://github.com/Rblack1994/BattleShips/blob/master/images/PaintMenu.jpg)
+
 **User Interface:**  
 
 ##Game Screens:  
