@@ -6,14 +6,8 @@ Ryan Black	Aslan Chadwick      Lachlan Parrent-Seidel
 ###Game Summary
 Battleships is a turn based strategy game played on a 10x10 grid where players must attempt to correctly track and destroy enemy ships by identifying their location inside the grid. There are 5 types of ships with size varying from 5-2 units in length.
 The winner is the player who destroys all of the enemy’s ships first.  
-The ships within the game are as follows:  
-  **Type of ship 	    Size**  
-  Aircraft carrier    5  
-  Battleship 	    4  
-  Submarine 	    3  
-  Destroyer 	    3  
-  Patrol boat  	    2  
-Tug Boat            1
+The ships within the game are as follows:    
+![](http://i.imgur.com/V056vyz.png)  
 ###Implementation
 The target platform for this project is windows pc , it will be coded in the c# language. 
 
@@ -24,7 +18,17 @@ The target platform for this project is windows pc , it will be coded in the c# 
 **User Interface:**  
 
 ##Game Screens:  
+  Main Menu:  
+![](https://github.com/Rblack1994/BattleShips/blob/master/images/PaintMenu.jpg)  
   
+Options Menu:  
+![](http://i.imgur.com/o9RghFk.png)  
+  
+In-Game:  
+![](http://i.imgur.com/hvtuEn6.png) 
+  
+Basic Flow Diagram:  
+![](http://i.imgur.com/YTNOCqQ.png)  
 ##User Interface:  
   
 ## Gameplay:
